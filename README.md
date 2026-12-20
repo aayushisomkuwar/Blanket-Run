@@ -6,7 +6,9 @@
 
 🔗 **Live Application:** [https://blanket-run-rho.vercel.app](https://blanket-run-rho.vercel.app)
 
-🎥 **Demo Video:** *Add YouTube link here*
+🎥 **Demo Video:** https://youtu.be/5nvYQhDmZNE
+
+Kindly read the Blanket_Run_Implementation_Writeup(1).pdf
 
 ---
 
