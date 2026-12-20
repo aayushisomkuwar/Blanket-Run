@@ -1,0 +1,1 @@
+https://87n0z47lmk.execute-api.ap-south-1.amazonaws.com/prod
